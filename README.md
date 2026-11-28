@@ -62,31 +62,9 @@ To load your personal server list, create or select a Discord application in the
 
 The redirect step is required for personal server access. Arcord uses the approved access token for the current session.
 
-### Channel summaries and bot messages
+## Local profile preview ADVICE
 
-These features use a Discord bot that belongs to an application you manage.
-
-1. In the Discord Developer Portal, create an application and add a bot in its **Bot** settings.
-2. In the bot settings, enable **Message Content Intent** if you want channel summaries to read message text.
-3. Add the bot to each server you want it to read. Grant **View Channel** and **Read Message History** in selected channels.
-4. In Arcord, open **Settings**, paste the bot token in **Bot token**, then select **Connect bot**. Arcord keeps the token for this running session.
-5. Open **Channel summaries** to load servers and channels. Open **Quick message** to enter a recipient's user ID and load the bot's conversation history.
-
-Discord can restrict which recipients a bot can message. Use bot messages for conversations you are allowed to start and in accordance with Discord's Developer Terms and policies.
-
-### Spotify lyrics and Discord activity
-
-1. In Arcord, save your Discord application's ID in **Rich Presence** or **Settings**.
-2. Sign into the Discord desktop application.
-3. In **Lyrics**, select **Connect Spotify** and approve read only playback access.
-4. Select **Follow Spotify and publish lyrics automatically**. The activity appears while Spotify is playing. If synced lyrics are available, Arcord updates the two lyric lines using the playback position.
-5. Select **Stop Spotify activity** to keep listening without sharing the activity. Pausing Spotify clears the activity, and it returns on playback if following is still enabled. **Disconnect Spotify** also clears it.
-
-Arcord recommends update intervals of 30 to 60 seconds. Shorter intervals may be rate limited by Discord. You can change the interval.
-
-## Local profile preview
-
-**Profile studio** builds a local mock profile preview. **Render profile** opens the preview in Arcord. It does not edit or publish a Discord account profile. Use renders only for private customization and clearly identified mockups. Do not use them to impersonate someone, mislead people, or present a mockup as a genuine Discord profile. Use Quick message responsibly and do not use it for spam, harassment, or unsolicited mass messages. Follow [Discord's Terms](https://discord.com/terms) and [Community Guidelines](https://discord.com/guidelines).
+**Profile studio** builds a local mock profile preview. **Render profile** opens the preview in Arcord. It does not edit or publish a Discord account profile. Use renders only for private customization and clearly identified mockups. Do not use them to impersonate someone, impersonate bots, mislead people, or present a mockup as a genuine Discord profile. Use Quick message responsibly and do not use it for spam, harassment, or unsolicited mass messages. Follow [Discord's Terms](https://discord.com/terms) and [Community Guidelines](https://discord.com/guidelines).
 
 ## Build from source
 
@@ -96,18 +74,10 @@ To build Arcord yourself, install the .NET 10 SDK, download this repository as a
 dotnet run --project .\Arcord.csproj
 ```
 
-To create the standalone Windows x64 release:
-
-```powershell
-dotnet publish .\Arcord.csproj -c Release -r win-x64 --self-contained -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o .\bin\Release\Arcord-1.0.0
-```
-
-The published `Arcord.exe` is in the output folder. The source repository also includes a GitHub Actions release workflow. Once the source is in the `qupixs/Arcord` repository, pushing a version tag such as `v1.0.0` will build the release and attach the executable automatically.
-
 ## License and contact
 
-Arcord's original source code and assets are provided under [LICENSE](LICENSE). You may use and modify the source for your own use. You may not redistribute the source or modified copies. Please use the original published release. Modified clients are unsupported.
+You may use and modify the source for your own use. You may not redistribute the source or modified copies. Please use the original published release. Modified clients are unsupported and I will not respond to messages if you have issues with a modified client.
 
-Some bundled badge images and other assets come from third party projects and may have separate terms. Refer to their sources before reusing those assets.
-
-For licensing questions or other enquiries, email [qupix.dev@proton.me](mailto:qupix.dev@proton.me).
+For questions or other enquiries, email [qupix.dev@proton.me](mailto:qupix.dev@proton.me).
+Project belongs to @qupixs, project showcases on Instagram: @qupixs
+The discord used in the showcase images is NOT the support discord, use email above.
