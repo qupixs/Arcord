@@ -1,5 +1,6 @@
 # Arcord
 
+**Important**: I will have to register as a business to allow spotify connections. Spotify lyrics may not work.
 Arcord is a Windows desktop companion for Discord, built to work alongside Archopy. It includes a local profile preview, bot based messages, channel summaries, Rich Presence and Spotify lyrics.
 
 ## Screenshots
